@@ -969,13 +969,15 @@
 			<Preference title="Tercihler">
 				<Item id="6001" name="Kapat"/>
 				<Global title="Genel">
-					<Item id="6123" name="Yerelleştirme"/>
+					<Item id="6123" name="&amp;Yerelleştirme"/>
 					<Item id="6131" name="Menü"/>
-					<Item id="6122" name="Gizle (Alt ya da F10 tuşuyla geçiş yapın)"/>
-					<Item id="6132" name="Sağdaki kısayolları gizle ＋ ▼ ✕"/>
+					<Item id="6122" name="&amp;Gizle (Alt ya da F10 tuşuyla geçiş yapın)"/>
+					<Item id="6132" name="&amp;Sağdaki kısayolları gizle ＋ ▼ ✕"/>
 					<Item id="6133" name="Durum çubuğu"/>
-					<Item id="6134" name="Gizle"/>
-					<Item id="7165" name="Diyalog yazı boyutu (Notepad++ uygulamasının yeniden başlatılması gerekir)"/>
+					<Item id="6134" name="Gi&amp;zle"/>
+					<Item id="7165" name="Diyalog yazı tipi (Notepad++ uygulamasının yeniden başlatılması gerekir)"/>
+					<Item id="7166" name="&amp;Boyut:"/>
+                    <Item id="7168" name="Ad:"/>
 				</Global>
 				
 				<Toolbar title="Araç çubuğu">
@@ -1039,6 +1041,7 @@
 					<Item id="6245" name="Sanal alanı etkinleştir"/>
 					<Item id="6214" name="Satırı seçmeden kopyalamayı/kesmeyi etkinleştir"/>
 					<Item id="6266" name="Seçilen yazının sürüklenip bırakılmasını etkisizleştir"/>
+					<Item id="6280" name="Her belge için varsayılan olarak sözcük kaydırmayı etkinleştir"/>
 					<Item id="6225" name="Seçilmiş yazının arkaplanına özel rengi uygula"/>
 					<Item id="6651" name="Şimdiki satır işaretçisi"/>
 					<Item id="6652" name="Hiçbiri"/>
@@ -1231,8 +1234,6 @@
 				<Searching title="Arama">
 					<Item id="6902" name="Bul penceresinde sabit genişlikli yazıtipi kullan (notepad++ yeniden başlatılmalıdır)"/>
 					<Item id="6903" name="Bul penceresi, arama sonuçlar penceresine yönlendirdiğinde açık kalsın"/>
-					<Item id="6904" name="Tüm açılmış pencerelerde tümünü değiştirmeyi onayla"/>
-					<Item id="6905" name="Değiştir: Sonraki eşleşmeye geçme"/>
 					<Item id="6906" name="Bul sonucu penceresi: Her bulunan satır için mümkünse sadece tek girdi göster"/>
 					<Item id="6907" name="Bul diyaloğu başlatıldığı zaman"/>
 					<Item id="6908" name="Bul alanını seçili yazı ile doldur"/>
@@ -1362,7 +1363,7 @@
 				
 				<MISC title="Çeşitli">
 					<ComboBox id="6347">
-						<Element name="Şimdiki dosya için etkinleştir"/>
+						<Element name="Mevcut dosyalar için etkinleştir"/>
 						<Element name="Tüm sekmeler için etkinleştir"/>
 						<Element name="Etkisizleştir"/>
 					</ComboBox>
@@ -1648,6 +1649,7 @@ Güvenlik dolayısıyla açılan shortcuts.xml dosyasını gözden geçirin. Eğ
 			<SymlinkLoadingWarning title="Uyarı: Sembolik bağlantı yükleme donmaya neden olabilir" message="Klasörü çalışma alanı olarak aç panelinde sembolik bağlantı yüklemeyi etkinleştirmek, Notepad++ uygulamasının sonsuz döngüye girmesine ve donmasına neden olabilir.
 Bu durum, dizin sembolik bağlantıları üst klasörlere yönlendirildiğinde veya dairesel başvurular oluşturduğunda meydana gelebilir.
 Yalnızca riskleri anlıyorsanız devam edin."/>
+            <UnPin2Sort title="Sekmeleri sıralama" message="Sabitlenmiş dosyalar sıralanamaz. Önce sabitlenmiş tüm dosyaların sabitlemesi kaldırılsın mı?"/>
 		</MessageBox>
 		<ClipboardHistory>
 			<PanelTitle name="Pano geçmişi"/>
@@ -1773,6 +1775,8 @@ Yalnızca riskleri anlıyorsanız devam edin."/>
 			<default-open-save-select-folder value="Varsayılan dizin için bir klasör seçin"/><!-- Nasıl yeniden üretilir: Ayarlar > Tercihler > Varsayılan Dizin > [...] -->
 			<shift-change-direction-tip value="Shift+Enter ile diğer yönde arama yapın."/>
 			<two-find-buttons-tip value="2 bul düğmeli mod"/>
+			<confirm-replace-in-all-open-docs-tip value="&quot;Tüm açık belgelerde tümünü değiştir&quot; işlemini onayla"/>
+            <replace-and-stop-tip value="Değiştirdikten sonra bir sonraki eşleşmeye geçme"/>
 			<find-in-files-filter-tip value="Şunların içinde bul - cpp, cxx, h, hxx ve hpp:
 *.cpp *.cxx *.h *.hxx *.hpp
 
@@ -1786,6 +1790,7 @@ Tüm dosyalarda bul ama şu klasörleri tekrarlı olarak hariç tut - log ya da 
 *.* !+\log*"/><!-- Nasıl yeniden üretilir: Bul penceresinde Farenin ucu "Dosyalarda bul" sekmesi içinde "Filtreler" etiketi üzerinde tutulur. -->
 			<find-in-files-select-folder value="İçinde arama yapılacak bir klasör seçin"/><!-- Nasıl yeniden üretilir: Bul > Dosyalarda bul > [...] -->
 			<find-in-files-dir-from-active-doc-tip value="Dizin alanını aktif belgeye dayanarak doldur"/><!-- Nasıl yeniden üretilir: Ara > Dosyalarda bul > [<<] -->
+			<find-highlight-mode-tip value="Yazarken etkin belgedeki geçerli aramayla eşleşen tüm sonuçları vurgula"/>
 			<find-status-top-reached value="Bulma: Dosyanın başına ulaşıldı, sondan birinci eşleşme bulundu."/>
 			<find-status-end-reached value="Bulma: Dosyanın sonuna ulaşıldı, baştan birinci eşleşme bulundu."/>
 			<find-status-replaceinfiles-1-replaced value="Dosyalarda değiştir: 1 eşleşme değiştirildi"/>
@@ -1810,6 +1815,7 @@ Tüm dosyalarda bul ama şu klasörleri tekrarlı olarak hariç tut - log ya da 
 			<find-status-replace-readonly value="Değiştir: Yazı değiştirilemez. Şu anki dosya yalnızca okunabilir"/>
 			<find-status-cannot-find value="Bulma: &quot;$STR_REPLACE$&quot; yazısı bulunamadı"/>
 			<find-status-cannot-find-pebkac-maybe value="Verilen olay bulunamıyor. &quot;Sözcük kaydırmayı&quot; (açmayı), &quot;Büyük/Küçük harf eşleştir&quot; (kapatmayı), ya da &quot;Tüm kelimeyi eşleştir&quot; (kapatmayı) kontrol etmeyi unutmuş olabilirsiniz."/>
+			<find-status-regex-find-empty-string value="Belirtilen düzenli ifade boş metinlerle eşleşiyor."/>
 			<find-status-scope-selection value="seçili metinde"/>
 			<find-status-scope-all value="tüm dosyada"/>
 			<find-status-scope-backward value="dosyanın başından içboşluk simgesine kadar"/>
